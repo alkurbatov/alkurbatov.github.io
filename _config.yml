@@ -63,3 +63,4 @@ defaults:
       author: "Aleksandr Kurbatov"
       excerpt_separator: <!--more-->
       layout: "post"
+      lang: ru
